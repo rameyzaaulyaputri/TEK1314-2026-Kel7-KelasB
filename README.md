@@ -14,3 +14,7 @@ Kelompok 7 mensimulasikan serangan siber terhadap aplikasi web yang terhubung de
 Seluruh aktivitas serangan akan dipantau oleh Monitoring Node (Security Onion) yang ditempatkan pada segmen jaringan `intnet-kel7` (192.168.7.0/24) dengan Promiscuous Mode aktif untuk menangkap seluruh lalu lintas jaringan.
 
 > **Catatan:** Target Node semula direncanakan menggunakan Metasploitable 2/DVWA (MySQL) sebagai simplifikasi cepat. Rancangan direvisi menjadi Ubuntu Server + PostgreSQL + aplikasi web custom agar replikasi tech stack lebih akurat terhadap backend proyek IoT asli (PostgreSQL, bukan MySQL).
+
+
+## DEMONSTRASI VIDIO KELOMPOK 7
+https://youtu.be/LvKv6l8xESU?si=MkPARpYUZeQMN_qZ
